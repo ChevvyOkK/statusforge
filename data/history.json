@@ -1,12 +1,6 @@
 {
   "portfolio-site": [
     {
-      "t": "2026-08-26T09:26:50.746Z",
-      "status": "up",
-      "latencyMs": 1167,
-      "httpStatus": 200
-    },
-    {
       "t": "2026-08-26T10:06:41.158Z",
       "status": "up",
       "latencyMs": 1037,
@@ -2999,15 +2993,15 @@
       "status": "up",
       "latencyMs": 1057,
       "httpStatus": 200
+    },
+    {
+      "t": "2026-11-30T10:23:41.942Z",
+      "status": "up",
+      "latencyMs": 1749,
+      "httpStatus": 200
     }
   ],
   "skillforge-web": [
-    {
-      "t": "2026-08-26T09:26:50.746Z",
-      "status": "up",
-      "latencyMs": 152,
-      "httpStatus": 200
-    },
     {
       "t": "2026-08-26T10:06:41.158Z",
       "status": "up",
@@ -6001,15 +5995,15 @@
       "status": "up",
       "latencyMs": 121,
       "httpStatus": 200
+    },
+    {
+      "t": "2026-11-30T10:23:41.942Z",
+      "status": "up",
+      "latencyMs": 378,
+      "httpStatus": 200
     }
   ],
   "skillforge-api": [
-    {
-      "t": "2026-08-26T09:26:50.746Z",
-      "status": "up",
-      "latencyMs": 31210,
-      "httpStatus": 401
-    },
     {
       "t": "2026-08-26T10:06:41.158Z",
       "status": "up",
@@ -9003,15 +8997,15 @@
       "status": "degraded",
       "latencyMs": 118,
       "httpStatus": 503
+    },
+    {
+      "t": "2026-11-30T10:23:41.942Z",
+      "status": "degraded",
+      "latencyMs": 127,
+      "httpStatus": 503
     }
   ],
   "evosim": [
-    {
-      "t": "2026-08-26T09:26:50.746Z",
-      "status": "up",
-      "latencyMs": 277,
-      "httpStatus": 200
-    },
     {
       "t": "2026-08-26T10:06:41.158Z",
       "status": "up",
@@ -12005,15 +11999,15 @@
       "status": "up",
       "latencyMs": 33,
       "httpStatus": 200
+    },
+    {
+      "t": "2026-11-30T10:23:41.942Z",
+      "status": "up",
+      "latencyMs": 389,
+      "httpStatus": 200
     }
   ],
   "aether-agency": [
-    {
-      "t": "2026-08-26T09:26:50.746Z",
-      "status": "up",
-      "latencyMs": 247,
-      "httpStatus": 200
-    },
     {
       "t": "2026-08-26T10:06:41.158Z",
       "status": "up",
@@ -15007,15 +15001,15 @@
       "status": "up",
       "latencyMs": 40,
       "httpStatus": 200
+    },
+    {
+      "t": "2026-11-30T10:23:41.942Z",
+      "status": "up",
+      "latencyMs": 332,
+      "httpStatus": 200
     }
   ],
   "nexuspc": [
-    {
-      "t": "2026-08-26T09:26:50.746Z",
-      "status": "up",
-      "latencyMs": 351,
-      "httpStatus": 200
-    },
     {
       "t": "2026-08-26T10:06:41.158Z",
       "status": "up",
@@ -18009,15 +18003,15 @@
       "status": "up",
       "latencyMs": 39,
       "httpStatus": 200
+    },
+    {
+      "t": "2026-11-30T10:23:41.942Z",
+      "status": "up",
+      "latencyMs": 362,
+      "httpStatus": 200
     }
   ],
   "swarm-arena-server": [
-    {
-      "t": "2026-08-26T09:26:50.746Z",
-      "status": "up",
-      "latencyMs": 12178,
-      "httpStatus": 200
-    },
     {
       "t": "2026-08-26T10:06:41.158Z",
       "status": "up",
@@ -21011,15 +21005,15 @@
       "status": "degraded",
       "latencyMs": 289,
       "httpStatus": 503
+    },
+    {
+      "t": "2026-11-30T10:23:41.942Z",
+      "status": "degraded",
+      "latencyMs": 91,
+      "httpStatus": 503
     }
   ],
   "swarm-arena-client": [
-    {
-      "t": "2026-08-26T09:26:50.746Z",
-      "status": "up",
-      "latencyMs": 86,
-      "httpStatus": 200
-    },
     {
       "t": "2026-08-26T10:06:41.158Z",
       "status": "up",
@@ -24012,6 +24006,12 @@
       "t": "2026-11-30T01:26:20.022Z",
       "status": "up",
       "latencyMs": 38,
+      "httpStatus": 200
+    },
+    {
+      "t": "2026-11-30T10:23:41.942Z",
+      "status": "up",
+      "latencyMs": 396,
       "httpStatus": 200
     }
   ]
