@@ -1,5 +1,9 @@
 # StatusForge
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
+
+**Демо:** https://statusforge-one.vercel.app
+
 Live status dashboard for every deployed service in this portfolio —
 [SkillForge](https://github.com/ChevvyOkK/skillforge),
 [EvoSim](https://github.com/ChevvyOkK/evosim),
